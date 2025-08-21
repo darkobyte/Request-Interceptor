@@ -1,0 +1,24 @@
+{
+  "name": "puppeteer-request-interceptor",
+  "version": "1.0.0",
+  "description": "Intercept and log HTTP requests made by browser interactions using Puppeteer",
+  "main": "interceptor.js",
+  "scripts": {
+    "start": "node interceptor.js",
+    "install-deps": "npm install"
+  },
+  "dependencies": {
+    "puppeteer": "^21.5.2",
+    "fs": "^0.0.1-security"
+  },
+  "keywords": [
+    "puppeteer",
+    "http",
+    "requests",
+    "interceptor",
+    "api",
+    "scraping"
+  ],
+  "author": "",
+  "license": "MIT"
+}
